@@ -23,6 +23,7 @@
 - **Volume mixer.** Two sliders per program: what you hear, and how loud it is in your clips. Leave Discord out of a recording without muting it.
 - **Filters.** 13 presets, plus sliders for saturation, contrast, warmth, hue and more.
 - **Careful with your files.** Clips are checked before they get their name, and recordings cut off by a crash are finished at the next start.
+- **Easy switch.** Copies your shortcuts and replay settings from the NVIDIA overlay, and can remove the NVIDIA app for you.
 - **Nothing is put into games.** No injection and no driver.
 
 <div align="center">
@@ -52,7 +53,10 @@ That's one PC with an NVIDIA card. Other PCs will differ, and AMD and Intel grap
 
 Nexora isn't code signed, so Windows may say it doesn't know the app. **More info > Run anyway** continues.
 
-To remove it, use Windows' **Installed apps** page. Your clips stay.
+**Coming from the NVIDIA overlay?** If the NVIDIA app is installed, the installer can remove it for you: tick the box, and NVIDIA's own uninstaller
+opens. Your graphics driver and the NVIDIA Control Panel stay. It's off unless you tick it, and Nexora also works next to the NVIDIA app.
+
+To remove Nexora, use Windows' **Installed apps** page. Your clips stay.
 
 <details>
 <summary>What the administrator rights are for</summary>
