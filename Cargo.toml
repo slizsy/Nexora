@@ -1,5 +1,6 @@
 [package]
 name = "nexora"
+build = "src/build.rs"
 version = "0.3.2"
 edition = "2024"
 

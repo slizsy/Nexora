@@ -4,7 +4,7 @@
 
 # Nexora
 
-**A light game overlay for Windows. Instant Replay, recording, screenshots, filters, statistics and a volume mixer, one shortcut away.**
+**A lightweight replacement for the NVIDIA overlay.** Instant Replay, recording, screenshots, filters, statistics and a volume mixer,<br>with the same layout and shortcuts you already know.
 
 [![Download](https://img.shields.io/github/v/release/slizsy/Nexora?label=download&color=white&labelColor=191919)](https://github.com/slizsy/Nexora/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-white?labelColor=191919)
@@ -106,12 +106,13 @@ Captures go to `Videos\Nexora\<program>`. Settings are in `%APPDATA%\Nexora\sett
 
 ### Code
 
+`cargo build --release` makes `target/release/Nexora.exe`. The installer in the releases is made separately.
+
 - `src/main.rs` windows, shortcuts, what each button does
 - `src/panel.rs` how the menu looks, `src/gfx.rs` drawing and movement
 - `src/recorder.rs` replay and recording, `src/video.rs` capture and encoding, `src/audio.rs` sound, `src/mp4.rs` files
 - `src/viewer.rs` the player
 - `src/mixer.rs` volumes, `src/safe.rs` where files can go, `src/board.rs` how the statistics look, `src/crash.rs` logs and reports
-- `setup/` the installer. `powershell -ExecutionPolicy Bypass -File setup/make.ps1` builds `dist/NexoraSetup.exe`; only release that one
 - `src/filter.rs` filters, `src/stats.rs` statistics, `src/files.rs` the gallery's files
 - `src/shot.rs` screenshots, `src/settings.rs` settings
 
@@ -127,8 +128,6 @@ None of these open a window or save anything from the real screen or microphone.
 - `Nexora.exe --selftest <folder> [hevc]` makes a replay and a recording from a made up picture and tone (13 s)
 - `Nexora.exe --capture-speed` runs the real screen through the encoder, counts, and throws it away (result in `%TEMP%\nexora-speed.txt`)
 - `Nexora.exe --playtest <clip.mp4> <folder>` plays, pauses and jumps without a window or sound, and saves two pictures
-- `python tools/drive.py <Nexora.exe> <empty folder> <some.png> <some.mp4>` uses the real app on an invisible desktop. It sets
-  `NEXORA_TEST`, which keeps filters off the real screen and lets it run next to the real Nexora
 
 ---
 
